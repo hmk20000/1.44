@@ -1,0 +1,6 @@
+bin/
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
